@@ -1,8 +1,3 @@
----
-priority: 0
-title: mc (maestro core utils)
----
-
 ## Checking types
 
 - `isUndefined(value)`

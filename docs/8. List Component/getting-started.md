@@ -1,7 +1,4 @@
----
-priority: 2
-title: Getting Started
----
+# Getting Started
 
 (Full docs coming soon); but it's pretty much like this:
 

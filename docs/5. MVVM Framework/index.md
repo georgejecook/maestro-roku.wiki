@@ -1,7 +1,3 @@
----
-priority: 0
-title: Overview
----
 # Overview
 
 Maestro is an MVVM (Model View View Model) framework. This pattern is, in the author's opinion, well suited to Roku development:

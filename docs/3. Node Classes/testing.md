@@ -1,8 +1,3 @@
----
-priority: 0
-title: Testing
----
-
 # Testing recommendations
 
 Nodeclass generated code injects the top and global vars into the class, and appends them to m. Because of this, there will be scenarios where your unit tests will also need to inject a top and m.

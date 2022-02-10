@@ -1,8 +1,4 @@
----
-priority: 10
-title: Mixins
----
-# mixins
+# Mixins
 Maestro mixes in some behavior into BaseView as, as follows:
 
 ## FocusMixin

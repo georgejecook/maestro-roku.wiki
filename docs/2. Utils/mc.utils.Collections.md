@@ -1,8 +1,3 @@
----
-priority: 3
-title: mc.utils.Collections
----
-
 # Overview
 
 Maestro contains utility functions to aid with working with collections, and node wrappers for certain types of common collections.

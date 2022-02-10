@@ -1,8 +1,3 @@
----
-priority: 1
-title: mc.tasks (maestro task utils)
----
-
 # Overview
 
 To save on boilerplate code, and improve navigatability in the ide, maestro provides wrappers that allow for easy creation of observers, which take function pointers, instead of strings, and will automatically call back with the node, value, node and value, or nothing, depending the `sendMode`

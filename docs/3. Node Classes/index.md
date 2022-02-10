@@ -1,7 +1,3 @@
----
-priority: 0
-title: Overview
----
 # Node classes
 
 Maestro exists to save you writing error prone boilerplate code.

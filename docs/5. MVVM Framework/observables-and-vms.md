@@ -1,8 +1,3 @@
----
-priority: 1
-title: Observables and Viewmodels
----
-
 ## Observables and ViewModels
 
 ### `BaseObservable`

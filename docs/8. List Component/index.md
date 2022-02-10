@@ -1,7 +1,3 @@
----
-priority: 9000
-title: Overview
----
 # Overview
 
 Lists on roku, without the headache and heartbreak

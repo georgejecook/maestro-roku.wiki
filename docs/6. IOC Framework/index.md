@@ -1,7 +1,3 @@
----
-priority: 1020
-title: Overview
----
 # IOC
 
 Maestro has a build in IOC framework.

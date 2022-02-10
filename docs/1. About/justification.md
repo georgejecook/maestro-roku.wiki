@@ -1,7 +1,3 @@
----
-priority: 4
-title: Justification
----
 # Justifying maestro's use
 
 There are many factors affecting the decision to adopt a technology, such as:
@@ -27,7 +23,7 @@ The base view, and mvvm framework of maestro, as well as core util functionality
 
 The following spreadsheet compares features between various open source roku technologies, and standard roku development:
 
-![table of tech comparisons](comparison.png "Tech comparison")
+<figure style="width:100%"><img src="comparison.png" alt="table of tech comparisons" title="Tech comparison" /></figure>
 
 ## Swot analysis
 
@@ -41,16 +37,16 @@ Maestro utilizes several modern roku technologies:
 To help evaluate each of these technologies, the following swot analysis are provided:
 
 ### brighterscript
-![bs swot analysis](bs-swot.png "Bs swot analysis")
+<figure><img src="bs-swot.png" alt="bs swot analysis" title="Bs swot analysis"></figure>
 
 ### ropm
-![ropm swot analysis](ropm-swot.png "ropm swot analysis")
+<figure><img src="ropm-swot.png" alt="ropm swot analysis" title="ropm swot analysis"></figure>
 
 ### maestro
-![maestro swot analysis](maestro-swot.png "maestro swot analysis")
+<figure><img src="maestro-swot.png" alt="maestro swot analysis" title="maestro swot analysis"></figure>
 
 ### maestro-list
-![maestro-list swot analysis](ml-swot.png "maestro swot analysis")
+<figure><img src="ml-swot.png" alt="maestro-list swot analysis" title="maestro swot analysis"></figure>
 
 ## Mitigating risks
 

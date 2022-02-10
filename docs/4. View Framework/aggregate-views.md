@@ -1,8 +1,3 @@
----
-priority: 3
-title: Aggregate Views
----
-
 # Overview
 
 Sadly, roku SceneGraph has a very limited view architecture. If you come from iOS, Android, or angular, you may be wondering how to know if a view/screen:

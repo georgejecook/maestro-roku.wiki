@@ -1,8 +1,3 @@
----
-priority: 1
-title: Getting started
----
-
 # Sample app
 
 If you want a quick look at maestro-roku, you can start with the maestro sample app that will get you running in no time:

@@ -1,7 +1,3 @@
----
-priority: 1000
-title: Debugging
----
 # Debugging
 
 ## General debugging tips

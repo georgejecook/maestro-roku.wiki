@@ -1,8 +1,3 @@
----
-priority: 100
-title: How to write
----
-
 # How to write a node class
 
 To write a node class, simply

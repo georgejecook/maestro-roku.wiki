@@ -1,8 +1,3 @@
----
-priority: 100
-title: Config
----
-
 # Additional node class config options
 
 Node classes provide the following additional config options, which you can put in your bsconfig.json's `maestro` settings:

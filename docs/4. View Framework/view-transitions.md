@@ -1,8 +1,3 @@
----
-priority: 3
-title: View Transitions
----
-
 # Overview
 Similar to iOS transitions, maestro *aggregate views* (i.e `TabController`, `NavController`, `DynamicController`), allow developers to have direct control over how views transition to one another.
 

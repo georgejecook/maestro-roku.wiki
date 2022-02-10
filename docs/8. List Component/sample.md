@@ -1,8 +1,3 @@
----
-priority: 1
-title: Sample
----
-
 ## Running the maestro-roku list sample app
 
   - `git clone git@github.com:georgejecook/maestro-roku.git`

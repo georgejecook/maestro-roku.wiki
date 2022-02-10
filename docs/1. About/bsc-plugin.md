@@ -1,7 +1,3 @@
----
-priority: 2
-title: Bsc plugin
----
 ## bsc plugin
 
 For the best possible experience, maestro-roku leverages the bsc compiler's wonderful plugin system, allowing maestro-roku to:

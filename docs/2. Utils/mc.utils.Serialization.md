@@ -1,8 +1,3 @@
----
-priority: 2
-title: mc.utils.Serialization
----
-
 # Overview
 
 Maestro supports serialization apis to make it easy to write objects to registry, or to json for other purposes.

@@ -1,8 +1,3 @@
----
-priority: 100
-title: Implementation details
----
-
 # Implementation details
 
 To keep code as testable as possible, yet conform as closely as possible to the _brighterscript_ nodeclass language feature propositions maestro does the following:

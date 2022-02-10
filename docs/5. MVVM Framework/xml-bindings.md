@@ -1,7 +1,3 @@
----
-priority: 2
-title: XML binding syntax
----
 # XML binding syntax
 
 ## Overview
