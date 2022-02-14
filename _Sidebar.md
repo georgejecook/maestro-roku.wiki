@@ -1,5 +1,5 @@
 **1. [About](/1.%20About/index.md)**
-- [Getting started](docs/1.%20About/start.html)
+- [Getting started](docs/1.%20About/start.md)
 - [Bsc plugin](/1.%20About/bsc-plugin.md)
 - [Justification](/1.%20About/justification.md)
 
