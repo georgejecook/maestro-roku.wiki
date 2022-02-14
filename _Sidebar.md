@@ -1,7 +1,7 @@
 **1. [About](/1.%20About/index.md)**
 - [Getting started](docs/1.%20About/start.md)
 - [Bsc plugin](docs/1.%20About/bsc-plugin.md)
-- [Justification](docs/1.%20About/justification.md)
+- [Justification](/justification.md)
 
 **2. [Utils](/2.%20Utils/index.md)**
 - [mc \(maestro core utils\)](/2.%20Utils/mc.md)
