@@ -1,3 +1,8 @@
+---
+priority: 0
+title: Overview
+---
+
 # Maestro provides the following:
 
  - Familiar view lifecycles (`onShow`, `onHide`, `onFirstShow`, `onGainedFocus`, etc)
