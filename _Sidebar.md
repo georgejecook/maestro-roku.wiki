@@ -1,7 +1,7 @@
-**1. [About](About)**
+**1. [About](about)**
 - [Getting started](Getting-started)
-- [Bsc plugin](Bsc-plugin)
-- [Justification](Justification)
+- [Bsc plugin](bsc-plugin)
+- [Justification](justification)
 
 **2. [Utils](Utils)**
 - [mc \(maestro core utils\)](mc)
