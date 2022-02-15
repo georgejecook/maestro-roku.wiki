@@ -1,5 +1,3 @@
-# XML binding syntax
-
 ## Overview
 
 Writing bindings and observers is cumbersome, and requires us to mix view and business logic, with boilerplate code.
