@@ -24,7 +24,7 @@
 - [Component lifecycle](Component-lifecycle)
 - [Mixins](Mixins)
 
-**5. [MVVM Framework](MVVM)**
+**5. [MVVM Framework](MVVM-Framework)**
 - [Observables and Viewmodels](Observables-and-ViewModels)
 - [XML binding syntax](Xml-bindings)
 
