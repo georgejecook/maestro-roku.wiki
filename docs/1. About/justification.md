@@ -23,7 +23,7 @@ The base view, and mvvm framework of maestro, as well as core util functionality
 
 The following spreadsheet compares features between various open source roku technologies, and standard roku development:
 
-<figure style="width:100%"><img src="comparison.png" alt="table of tech comparisons" title="Tech comparison" /></figure>
+<figure style="width:100%"><img src="docs/1.%20About/comparison.png" alt="table of tech comparisons" title="Tech comparison" /></figure>
 
 ## Swot analysis
 
@@ -36,17 +36,17 @@ Maestro utilizes several modern roku technologies:
 
 To help evaluate each of these technologies, the following swot analysis are provided:
 
-### brighterscript
-![bs swot analysis](/docs/1.%20About/bs-swot.pn "Bs swot analysis")
+#### brighterscript
+<figure style="width:100%"><img src="docs/1.%20About/bs-swot.png" alt="bs swot analysis" title="Bs swot analysis"></figure>
 
 ### ropm
-![ropm swot analysis](/docs/1.%20About/ropm-swot.png "ropm swot analysis")
+<figure><img src="docs/1.%20About/ropm-swot.png" alt="ropm swot analysis" title="ropm swot analysis"></figure>
 
 ### maestro
-![maestro swot analysis](/docs/1.%20About/maestro-swot.png "maestro swot analysis")
+<figure><img src="docs/1.%20About/maestro-swot.png" alt="maestro swot analysis" title="maestro swot analysis"></figure>
 
 ### maestro-list
-![maestro-list swot analysis](/docs/1.%20About/ml-swot.png "maestro swot analysis")
+<figure><img src="docs/1.%20About/ml-swot.png" alt="maestro-list swot analysis" title="maestro swot analysis"></figure>
 
 ## Mitigating risks
 
