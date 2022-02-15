@@ -1,40 +1,40 @@
-**1. [About](about-index)**
-- [Getting started](start)
-- [Bsc plugin](bsc-plugin)
-- [Justification](justification)
+**1. [About](about)**
+- [Getting started](Getting-started)
+- [Bsc plugin](Bsc-plugin)
+- [Justification](Justification)
 
-**2. [Utils](utils-index)**
+**2. [Utils](utils)**
 - [mc \(maestro core utils\)](mc)
 - [mc\.task \(maestro task utils\)](mc-tasks)
 - [mc\.utils\.Serialization](mc-utils-serialization)
 - [mc\.utils\.Collections](mc-utils-collections)
   
-**3. [Node Classes](node-classes-index)**
-- [Testing](testing)
-- [Config](config)
-- [How to write](how-to-write)
-- [Implementation details](implementation)
-- [Node task](node-task)
+**3. [Node Classes](Node-classes)**
+- [Testing](Testing)
+- [Config](Config)
+- [How to write](How-to-write)
+- [Implementation details](Implementation)
+- [Node task](Node-task)
 
-**4. [View Framework](view-framework-index)**
-- [Base Screen](base-screen)
-- [Base View](base-view)
-- [Aggregate Views](aggregate-views)
-- [View Transitions](view-transitions)
-- [Component lifecycle](component-lifecycle)
-- [Mixins](mixins)
+**4. [View Framework](View-framework)**
+- [Base Screen](BaseScreen)
+- [Base View](BaseView)
+- [Aggregate Views](Aggregate-views)
+- [View Transitions](View-transitions)
+- [Component lifecycle](Component-lifecycle)
+- [Mixins](Mixins)
 
-**5. [MVVM Framework](mvvm-index)**
-- [Observables and Viewmodels](observables-and-vms)
-- [XML binding syntax](xml-bindings)
+**5. [MVVM Framework](MVVM)**
+- [Observables and Viewmodels](Observables-and-ViewModels)
+- [XML binding syntax](Xml-bindings)
 
-**6. [IOC Framework](ioc-index)**
+**6. [IOC Framework](IOC)**
 
-**7. [More maestro goodness](more-goodness-index)**
+**7. [More maestro goodness](More-goodness)**
 
-**8. [List Component](list-component-index)**
-- [Sample](sample)
-- [Getting Started](getting-started)
+**8. [List Component](List-component)**
+- [Sample](Sample)
+- [Getting Started](Getting-started)
 
-**9. [Debugging](debugging-index)**
+**9. [Debugging](Debugging)**
 

@@ -1,4 +1,4 @@
-# Mixins
+# Overview
 Maestro mixes in some behavior into BaseView as, as follows:
 
 ## FocusMixin

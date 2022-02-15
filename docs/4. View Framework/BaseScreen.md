@@ -1,4 +1,4 @@
-### BaseScreen
+### Overview
 
 Extends `BaseView` and adds additional awareness for selections, loading state, if the user is reloading, and contains utility and application level functions. Application functions proxy main application activity such as playing a video, or showing a screen.
 

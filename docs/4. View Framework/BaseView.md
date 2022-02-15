@@ -1,4 +1,4 @@
-### BaseView
+### Overview
 
 This is the base view responsible for mixing in functions for focus management, key handling and providing the main framework. It light enough for use as a component; but not recommended for use in RowLists, Grids and other aggregate views which are expected to have a large amount of view items.
 

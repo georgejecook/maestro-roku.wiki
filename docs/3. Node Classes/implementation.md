@@ -1,4 +1,4 @@
-# Implementation details
+## Implementation details
 
 To keep code as testable as possible, yet conform as closely as possible to the _brighterscript_ nodeclass language feature propositions maestro does the following:
   - Maintains the original classes in the code (so they can be unit tested)

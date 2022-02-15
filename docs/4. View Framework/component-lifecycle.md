@@ -1,4 +1,4 @@
-## Component Lifecycle
+## Overview
 
 To make development easier, and remove boilerplate, a lifecycle is provided, so that all views and screens can override a few methods to get accurate access to their perceived state on screen. the lifecycle methods are invoked as follows:
 

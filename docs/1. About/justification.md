@@ -1,4 +1,4 @@
-# Justifying maestro's use
+## Justifying maestro's use
 
 There are many factors affecting the decision to adopt a technology, such as:
 
@@ -37,16 +37,16 @@ Maestro utilizes several modern roku technologies:
 To help evaluate each of these technologies, the following swot analysis are provided:
 
 ### brighterscript
-<figure><img src="bs-swot.png" alt="bs swot analysis" title="Bs swot analysis"></figure>
+![bs swot analysis](bs-swot.png "Bs swot analysis")
 
 ### ropm
-<figure><img src="ropm-swot.png" alt="ropm swot analysis" title="ropm swot analysis"></figure>
+![ropm swot analysis](ropm-swot.png "ropm swot analysis")
 
 ### maestro
-<figure><img src="maestro-swot.png" alt="maestro swot analysis" title="maestro swot analysis"></figure>
+![maestro swot analysis](maestro-swot.png "maestro swot analysis")
 
 ### maestro-list
-<figure><img src="ml-swot.png" alt="maestro-list swot analysis" title="maestro swot analysis"></figure>
+![maestro-list swot analysis](ml-swot.png "maestro swot analysis")
 
 ## Mitigating risks
 

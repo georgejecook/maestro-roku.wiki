@@ -1,4 +1,3 @@
-## Observables and ViewModels
 
 ### `BaseObservable`
 
