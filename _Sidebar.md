@@ -34,7 +34,7 @@
 
 **8. [List Component](List-component)**
 - [Sample](Sample)
-- [Getting Started](Getting-started)
+- [Getting Started](Getting-started-with-list-component)
 
 **9. [Debugging](Debugging)**
 
