@@ -1,9 +1,9 @@
-**1. [About](about)**
+**1. [About](About)**
 - [Getting started](Getting-started)
 - [Bsc plugin](Bsc-plugin)
 - [Justification](Justification)
 
-**2. [Utils](utils)**
+**2. [Utils](Utils)**
 - [mc \(maestro core utils\)](mc)
 - [mc\.task \(maestro task utils\)](mc-tasks)
 - [mc\.utils\.Serialization](mc-utils-serialization)
