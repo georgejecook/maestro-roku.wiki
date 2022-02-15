@@ -37,16 +37,16 @@ Maestro utilizes several modern roku technologies:
 To help evaluate each of these technologies, the following swot analysis are provided:
 
 #### brighterscript
-<figure stye="max-width:150%"><img src="docs/1.%20About/bs-swot.png" alt="bs swot analysis" title="Bs swot analysis" /></figure>
+<img src="docs/1.%20About/bs-swot.png" alt="bs swot analysis" title="Bs swot analysis" />
 
 ### ropm
-<img src="docs/1.%20About/ropm-swot.png" alt="ropm swot analysis" title="ropm swot analysis" style="max-width:160%" />
+<img src="docs/1.%20About/ropm-swot.png" alt="ropm swot analysis" title="ropm swot analysis" />
 
 ### maestro
-<img src="docs/1.%20About/maestro-swot.png" alt="maestro swot analysis" title="maestro swot analysis" style="max-width:160%" />
+<img src="docs/1.%20About/maestro-swot.png" alt="maestro swot analysis" title="maestro swot analysis" />
 
 ### maestro-list
-<img src="docs/1.%20About/ml-swot.png" alt="maestro-list swot analysis" title="maestro swot analysis" style="max-width:160%" />
+<img src="docs/1.%20About/ml-swot.png" alt="maestro-list swot analysis" title="maestro swot analysis" />
 
 ## Mitigating risks
 
