@@ -3,12 +3,10 @@
 If you want a quick look at maestro-roku, you can start with the maestro sample app that will get you running in no time:
 
  - `git clone git@github.com:georgejecook/maestro-roku.git`
- - `cd maestro-roku/samples`
  - `npm install`
- - `npm run ropm`
- - `code .`
  - Update `.env` file with your roku ip and password
- - Launch the app
+ - run the run target `Sample App`
+ - Launch the app from the main menu
 
 The sample contains examples of:
 
