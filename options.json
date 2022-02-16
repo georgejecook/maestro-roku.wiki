@@ -10,13 +10,7 @@
     ],
     "order": [
       "About.md",
-      "About:Getting-started.md",
-      "About:Bsc-plugin.md",
-      "About:Justification.md",
       "Utils.md",
-      "Utils:mc(maestro core utils).md",
-      "Utils:mc.utils.Serialization.md",
-      "Utils:mc.utils.Collections.md",
       "Node classes.md",
       "Node Classes:Testing.md",
       "Node Classes:Config.md",
