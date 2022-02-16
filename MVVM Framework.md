@@ -35,14 +35,14 @@ Some studios/companies use this pattern, such as [plex](https://medium.com/plexl
 Maestro xml bindings are safe and easy to use! If you get them wrong, the compiler will fail, and you will get diagnostics in vscode while you type :)
 
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide1.png "Typical diagnostic")
+![diagnostic](./images/ide1.png "Typical diagnostic")
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide2.png "Typical diagnostic")
+![diagnostic](./images/ide2.png "Typical diagnostic")
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide3.png "Typical diagnostic")
+![diagnostic](./images/ide3.png "Typical diagnostic")
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide4.png "Typical diagnostic")
+![diagnostic](./images/ide4.png "Typical diagnostic")
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide5.png "Typical diagnostic")
+![diagnostic](./images/ide5.png "Typical diagnostic")
 
-![diagnostic](/images/5.%20MVVM%20Framework/ide6.png "Typical diagnostic")
+![diagnostic](./images/ide6.png "Typical diagnostic")
