@@ -11,12 +11,10 @@
     "order": [
       "About.md",
       "Utils.md",
-      "Node classes.md",
       "Node Classes:Testing.md",
       "Node Classes:Config.md",
       "Node Classes:Implementation.md",
       "Node Classes:Node task.md",
-      "View framework.md",
       "View Framework:BaseScreen.md",
       "View Framework:BaseView.md",
       "View Framework:Aggregate Views.md",
