@@ -1,6 +1,6 @@
 # Overview
 
-(Full docs coming soon); but it's pretty much like this:
+## Quick example
 
 1. make some content:
 
@@ -50,3 +50,4 @@
     row = m.list@.getRowRenderer(rowIndex)
   end function
 ```
+
